@@ -18,7 +18,7 @@ jobs:
       - name: Checkout private repo
         uses: actions/checkout@v4
         with:
-          repository: tempforjmf-creator/itunes-src-album
+          repository: liapjm/iacheck-priv
           token: ${{ secrets.PRIVATE_REPO_TOKEN }}
           path: private-repo
 
